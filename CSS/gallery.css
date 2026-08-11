@@ -60,7 +60,8 @@
   .gallery-thumbnails {
     grid-template-columns: 1fr;
     gap: 1.25rem;
-    width: 92%;
+    width: 60%;
+   padding: 0 20px;
   }
 
   .gallery-thumbnails img {
