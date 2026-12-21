@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     scrollTrigger: {
       trigger: ".title",        // .titleがトリガー
-      start: "top 60%",         // 要素上部が画面の60%位置に来たら発火
+      start: "end 60%",         // 要素上部が画面の60%位置に来たら発火
       toggleActions: "play none none none", // 一度再生のみ
       once: true,               // 1回のみ実行
     }
