@@ -9,7 +9,7 @@ gsap.utils.toArray(".feature").forEach(section => {
   const tl = gsap.timeline({
     scrollTrigger: {
       trigger: section,      // このセクションがトリガー
-      start: "top 80%"       // セクション上部が画面の80%位置に来たら発火
+      start: "end 50%"       // セクション下部が画面の50%位置に来たら発火
       // once: true をここに書くとScrollTrigger全体を1回だけにできる
     }
   });
